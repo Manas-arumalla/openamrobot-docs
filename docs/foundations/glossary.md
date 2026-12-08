@@ -117,3 +117,27 @@ Source: [the manipulation framework and Device Package scope](https://github.com
 
 **Next:** return to the [rc.1 quick start](../reference/openamrobot-2/digital-twin/rc1/quick-start.md)
 or [choose a learning path](../start-here/index.md).
+
+## rc.1 and Digital Twin
+
+rc.1 is the first release candidate of OpenAMRobot 2.0: the release. The Digital Twin is the whole-robot simulation that
+this release lets you install and run. "The rc.1 Digital Twin" means that simulation at that release.
+Source: [rc.1 Digital Twin](../reference/openamrobot-2/digital-twin/rc1/index.md).
+
+## Manifest
+
+A versioned list that names the exact commit of every repository that makes up a release, so that everyone installs
+the same software. The rc.1 install script reads it.
+Source: [manifest concepts](../reference/openamrobot-manifest/concepts.md).
+
+## Launch profile
+
+A named way to start the simulation, such as `fast`, `fine` or `firmware_sil`. It sets what is simulated and how
+detailed. The quick start uses `fast`.
+Source: [launch profiles and arguments](../reference/openamrobot-2/digital-twin/rc1/launch.md).
+
+## BOM and BOM issue
+
+BOM is the bill of materials, the list of parts of the robot. An "issue" such as 7.17-F is one numbered version of that
+list. Public pages show a reference snapshot of the list; the project owner decides which issue is current.
+Source: [hardware architecture](../reference/openamrobot-2/hardware-architecture.md).
