@@ -1,18 +1,19 @@
-# Section B facts of record (Drive documents and team Slack, as of 1 Nov 2026) that the model uses.
+# Section B facts of record that the model uses. Documents in force as of 7 Dec 2026; the geometry facts below date from 1 to 9 Nov 2026
+# unless a line says otherwise. The lift stop sensor, flag rod and receiver frame facts are kept as a record: those parts are no longer drawn.
 # Units: metres, kilograms, radians unless stated. Frame: base_footprint (floor under the drive-axle midpoint,
 # x forward, y left, z up, REP 103/105). base_link = base_footprint + base_link_z.
-snapshot: "9 Nov 2026"
-window: "6 Nov to 9 Nov 2026"
+snapshot: "7 Dec 2026"
+window: "9 Nov to 7 Dec 2026"
 documents:
-  P-03: rev20.6 (8 Nov 2026; item 30, decision baseline of 8 Nov 2026, D-01 to D-34)
-  E-01: rev1.8 (8 Nov 2026; design text only since rev1.6, safety items pending D-22 to D-25, D-28, D-33)
-  M-01: rev19.10 (9 Nov 2026)
+  P-03: rev20.6 (8 Nov 2026; item 30, decision baseline of 8 Nov 2026, D-01 to D-34; no newer revision on 7 Dec 2026, the owner decisions of 26 Nov to 6 Dec 2026 are not yet entered in it)
+  E-01: rev1.8 (8 Nov 2026; design text only since rev1.6; not re-read on 7 Dec 2026; the stop chain of BOM 7.17-F sheet 04 is newer and under correction)
+  M-01: rev19.10 (9 Nov 2026; not re-read on 7 Dec 2026)
   P-02: rev19.2
-  BOM: Issue 7.15 (8 Nov 2026; Hardware BOM sheet, 148 records; the Overview header still says Issue 7.14 and the Mechanical sheet still has the old lift plate)
+  BOM: 7.17-F (3 Dec 2026; a design issue, not final, no harness cut, power-on or motion release; Hardware BOM sheet, 146 records, Option A quantities)
   B-02: rev18.11 (8 Nov 2026)
   S-01: rev18.3
   UC1: Use Case 1 Requirements Baseline rev18.6
-  decisions: .github decisions.yaml at 87c8486 on main (openAMRobot/.github#90, merged 10 Nov 2026; same tree as the reviewed head 6328f51; P-03 rev20.4 to rev20.6)
+  decisions: .github decisions.yaml last changed at 87c8486 (openAMRobot/.github#90, merged 10 Nov 2026; P-03 rev20.4 to rev20.6; it lags the owner decisions of 26 Nov to 6 Dec 2026)
   datums: openamr-upperbody-sw datums.yaml 2026-11-01.d (a8c304d; .c to .d adds the lift velocity and effort limits only, no geometry)
   sensor_frames: openamr-platform-sw sensor_frames.yaml (4926f40)
 base_link_z: 0.098          # B7, datums base_link_height_above_floor
@@ -44,10 +45,10 @@ arch: {top: 0.294, sheet: 0.002, walls_x: [-0.117, 0.117], ribs_y: [-0.077, 0.07
 # The screening below uses 5 mm S235; size about 150 x 130 mm until the drawing (with the two 50 x 24 mm lift cable openings).
 arch_fix: {kind: through-bolts with backing plate, bolts: M8 8.8, backing_t: 0.005, backing_material: S235JR, backing_size: [0.150, 0.130],
            backing_options: "tapped plate or 5 mm S235 with press-in nuts, the mechanical owner confirms", decision: D-21, status: "approved rule, drawing pending (mechanical owner)"}
-column: {section: [0.240, 0.060], retracted: 0.530, stroke: 0.350, mass: 11.7,
+column: {section: [0.240, 0.060], retracted: 0.520, stroke: 0.350, mass: 11.7,
          # DOLD supplier CAD Hexalift_EB530_Hub350_mit_Montagelaschen.STEP (owner, 8 Nov 2026; OCC bounding boxes, column frame: z from the column base)
-         foot: [0.280, 0.0604, 0.010], static_bottom: 0.010, static_profile_top: 0.503, static_top: 0.505,
-         inner: [0.2095, 0.0533, 0.470], inner_bottom_retracted: 0.060,
+         foot: [0.280, 0.0604, 0.010], static_bottom: 0.010, static_profile_top: 0.493, static_top: 0.495,
+         inner: [0.2095, 0.0533, 0.470], inner_bottom_retracted: 0.050,
          foot_screws: {x: 0.112, y: 0.020, role: "DOLD-internal (224 x 40 mm, underside counterbores), not the robot fixing"},
          tab_holes: {x: 0.130, y: 0.015, seat: 0.0045, role: "robot fixing (260 x 30 mm, top-face counterbores), D-20"},
          step: "Hexalift_EB530_Hub350_mit_Montagelaschen.STEP (DOLD, 2019-01-28)",
