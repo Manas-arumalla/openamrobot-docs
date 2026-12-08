@@ -90,6 +90,7 @@ nav:
     - Docking and charging: foundations/navigation/docking.md
   - How teaching by demonstration works:
     - foundations/embodied-ai/index.md
+    - Show, Correct, Judge: foundations/embodied-ai/show-correct-judge.md
     - Datasets and episodes: foundations/embodied-ai/datasets-and-episodes.md
     - Policies and VLA models: foundations/embodied-ai/policies-and-vla.md
   - ROS 2 in an afternoon:
