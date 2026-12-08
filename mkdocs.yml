@@ -60,6 +60,7 @@ nav:
     - Builder: paths/builder.md
     - Developer: paths/developer.md
     - Entrepreneur: paths/entrepreneur.md
+  - Explore the robot (interactive roadmap): reference/openamrobot-2/roadmap.md
 - Try the Digital Twin (rc.1):
   - Start here: reference/openamrobot-2/digital-twin/rc1/index.md
   - System requirements: reference/openamrobot-2/digital-twin/rc1/requirements.md
@@ -101,6 +102,7 @@ nav:
     - Debugging tools: foundations/ros2/debugging-tools.md
   - Glossary: foundations/glossary.md
 - Build and operate:
+  - Hardware and bill of materials: reference/openamrobot-2/hardware-architecture.md
   - Build:
     - build/index.md
     - Bring-up:
@@ -133,7 +135,6 @@ nav:
   - Reference use cases: reference/use-cases.md
   - OpenAMRobot 2.0 design:
     - reference/openamrobot-2/index.md
-    - Hardware architecture: reference/openamrobot-2/hardware-architecture.md
     - General arrangement: reference/openamrobot-2/general-arrangement.md
     - Mass and stability: reference/openamrobot-2/mass-and-stability.md
     - Dark-store pick simulation: reference/openamrobot-2/dark-store-simulation.md
@@ -148,7 +149,6 @@ nav:
         - Architecture: reference/openamrobot-2/digital-twin/grocery-demonstrator/architecture.md
         - Technical status: reference/openamrobot-2/digital-twin/grocery-demonstrator/status.md
         - Evidence links: reference/openamrobot-2/digital-twin/grocery-demonstrator/evidence.md
-    - Roadmap and status: reference/openamrobot-2/roadmap.md
   - Interfaces: reference/interfaces.md
   - Communication: reference/communication.md
   - openamr-* · the mobile robot:
