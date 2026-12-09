@@ -17,8 +17,8 @@ rendered robot includes the OpenArm 2.0 meshes of [enactic/openarm_description](
 | File | What it shows | Format |
 |---|---|---|
 | `01_twin_orbit_L1175_home.mp4` | The camera goes once around the robot. Lift at its middle stop (L1175), both arms in the home pose. | 12 s, 1280x720, 2.1 MB |
-| `02_lift_L1000_L1350.mp4` | The lift (DOLD, 350 mm stroke) travels from the lowest stop L1000 to the highest L1350 and back, arms at home. | 17 s, 1280x720, 0.4 MB |
-| `02_lift_L1000_L1350.gif` | The same as a GIF. | 17 s, 640x360, 12 fps, 1.1 MB |
+| `02_lift_L1000_L1350.mp4` | The lift (DOLD Hexalift V4 350, 350 mm stroke) travels from the lowest stop L1000 to the highest L1350 and back, arms at home. Stroke source: upperbody-sw `config/upperbody_configuration.yaml`, column `dold_v4_350` (stroke 0.350 m, retracted 0.530 m, extended 0.880 m), the supplier's Hexalift V4 350 (STEP `Hexalift_EB530_Hub350`, named in `config/datums.yaml`). | 17 s, 1280x720, 0.4 MB |
+| `02_lift_L1000_L1350.gif` | The same as a GIF. | 17 s, 640x360, 10 fps, 0.9 MB (images stay under 1 MB: scripts/check_docs.sh) |
 | `03_arms_home_hands_up.mp4` | Both OpenArm 2.0 arms move from home to the named pose hands_up and back, lift at L1175. | 14 s, 1280x720, 0.3 MB |
 | `04_still_L1175_hands_up.png` | Still image: lift at L1175, both arms in hands_up. | 1600x1200 |
 
@@ -32,7 +32,7 @@ MUJOCO_GL=egl .venv/bin/python render_clips.py --mjcf build/sim/bp000/openamrobo
 # web sizes and the GIF
 ffmpeg -i clips/<name>.mp4 -c:v libx264 -crf 26 -preset slow -pix_fmt yuv420p -movflags +faststart <name>.mp4
 ffmpeg -i clips/02_lift_L1000_L1350.mp4 \
-    -vf "fps=12,scale=640:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=96[p];[b][p]paletteuse=dither=bayer:bayer_scale=4" \
+    -vf "fps=10,scale=640:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=64[p];[b][p]paletteuse=dither=bayer:bayer_scale=4" \
     02_lift_L1000_L1350.gif
 ```
 
