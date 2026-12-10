@@ -117,3 +117,30 @@ Source: [the manipulation framework and Device Package scope](https://github.com
 
 **Next:** return to the [rc.1 quick start](../reference/openamrobot-2/digital-twin/rc1/quick-start.md)
 or [choose a learning path](../start-here/index.md).
+
+## rc.1 and Digital Twin
+
+rc.1 is the first release candidate of OpenAMRobot 2.0: the release. The Digital Twin is the whole-robot simulation that
+this release lets you install and run. "The rc.1 Digital Twin" means that simulation at that release.
+Source: [rc.1 Digital Twin](../reference/openamrobot-2/digital-twin/rc1/index.md).
+
+## Manifest
+
+In this project, the manifest is a repository (`openamrobot-manifest`) that lists the repositories that make up the
+software. It holds two kinds of list: a development list that follows branches, and a release snapshot that names the
+exact commit of every repository, so that everyone installs the same software. The rc.1 quick start installs from it
+with a bootstrap script.
+Source: [manifest concepts](../reference/openamrobot-manifest/concepts.md).
+
+## Launch profile
+
+A run profile chosen when you start the simulation (`profile:=...`). It decides whether emulated devices sit between
+the robot software and the physics: `fast` and `fine` have none (`fine` uses a smaller physics step), `firmware_sil`
+(the default) and `faults` use device emulators on virtual CAN. The quick start uses `fast`.
+Source: [launch profiles and arguments](../reference/openamrobot-2/digital-twin/rc1/launch.md).
+
+## BOM and BOM issue
+
+BOM is the bill of materials, the list of parts of the robot. An "issue" such as 7.17-F is one numbered version of that
+list. The hardware architecture page is a reference snapshot of the older issue 7.14 and says which newer documents are in force; the project owner decides which issue is current.
+Source: [hardware architecture](../reference/openamrobot-2/hardware-architecture.md).
