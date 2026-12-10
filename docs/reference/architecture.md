@@ -2,6 +2,8 @@
 
 OpenAMRobot separates implementation, contracts, releases, durable documentation and governance so each concern has one owner while the complete platform remains understandable from this knowledge hub.
 
+**How the parts work together:** this page lists who owns each layer. For how the running system fits together, see the [rc.1 architecture](openamrobot-2/digital-twin/rc1/architecture.md) and its [diagrams](openamrobot-2/digital-twin/rc1/diagrams.md), and explore the robot in the [interactive roadmap](openamrobot-2/roadmap.md).
+
 ## Layers
 
 | Layer | Owner |

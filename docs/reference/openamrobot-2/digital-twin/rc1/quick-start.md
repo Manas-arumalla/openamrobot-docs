@@ -19,6 +19,8 @@ New to the terminology? Read the [plain-English glossary](../../../../foundation
     A passing demonstration shows that the software and the model agree with each other. It is not hardware,
     physical acceptance or safety evidence.
 
+What does not work yet is listed in [Known issues and limitations](limitations.md).
+
 ## 1. What you will achieve
 
 The whole OpenAMRobot 2.0 model (mobile base, lift, two arms) stands in a Gazebo world with shelves. Nav2 and
